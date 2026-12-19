@@ -1,0 +1,241 @@
+network,f,method,fit time (s)
+Caltech36,0.05,GCN (features + structure),20.193590500042774
+Caltech36,0.05,GCN (structure only),20.23081020003883
+Caltech36,0.05,Common neighbors,0.5445618000230752
+Caltech36,0.05,Jaccard,0.9966980000026524
+Caltech36,0.05,Adamic/Adar,0.5895311000058427
+Caltech36,0.1,GCN (features + structure),18.5403207000345
+Caltech36,0.1,GCN (structure only),18.491019100008998
+Caltech36,0.1,Common neighbors,0.5214744999539107
+Caltech36,0.1,Jaccard,1.4103722000145353
+Caltech36,0.1,Adamic/Adar,0.8668374000117183
+Caltech36,0.15,GCN (features + structure),16.6222337000072
+Caltech36,0.15,GCN (structure only),16.616137799981516
+Caltech36,0.15,Common neighbors,0.542296500003431
+Caltech36,0.15,Jaccard,0.739127799984999
+Caltech36,0.15,Adamic/Adar,0.5618970000068657
+Caltech36,0.2,GCN (features + structure),14.930468100006692
+Caltech36,0.2,GCN (structure only),15.786664100014605
+Caltech36,0.2,Common neighbors,0.522288300038781
+Caltech36,0.2,Jaccard,1.0903842999832705
+Caltech36,0.2,Adamic/Adar,0.5429294999921694
+Reed98,0.05,GCN (features + structure),19.402712400013115
+Reed98,0.05,GCN (structure only),20.453460599994287
+Reed98,0.05,Common neighbors,0.558843299979344
+Reed98,0.05,Jaccard,1.1520509000401944
+Reed98,0.05,Adamic/Adar,0.7384152999729849
+Reed98,0.1,GCN (features + structure),18.49121730000479
+Reed98,0.1,GCN (structure only),19.65534050000133
+Reed98,0.1,Common neighbors,0.48165570001583546
+Reed98,0.1,Jaccard,1.0222459000069648
+Reed98,0.1,Adamic/Adar,0.7143555000075139
+Reed98,0.15,GCN (features + structure),17.960636199975852
+Reed98,0.15,GCN (structure only),19.162539599987213
+Reed98,0.15,Common neighbors,0.46639860002323985
+Reed98,0.15,Jaccard,1.0712824999936856
+Reed98,0.15,Adamic/Adar,0.5994911000016145
+Reed98,0.2,GCN (features + structure),16.619954699999653
+Reed98,0.2,GCN (structure only),18.12712050002301
+Reed98,0.2,Common neighbors,0.4760390000301413
+Reed98,0.2,Jaccard,1.1371083999983966
+Reed98,0.2,Adamic/Adar,0.6873657999676652
+Haverford76,0.05,GCN (features + structure),63.1804267000407
+Haverford76,0.05,GCN (structure only),62.3266826000181
+Haverford76,0.05,Common neighbors,2.898509400023613
+Haverford76,0.05,Jaccard,6.031786700012162
+Haverford76,0.05,Adamic/Adar,3.7539868999738246
+Haverford76,0.1,GCN (features + structure),57.21855059999507
+Haverford76,0.1,GCN (structure only),58.16829639999196
+Haverford76,0.1,Common neighbors,3.018723300017882
+Haverford76,0.1,Jaccard,6.067436899989843
+Haverford76,0.1,Adamic/Adar,3.6555782000068575
+Haverford76,0.15,GCN (features + structure),52.65455179999117
+Haverford76,0.15,GCN (structure only),54.82508280000184
+Haverford76,0.15,Common neighbors,2.898251699982211
+Haverford76,0.15,Jaccard,5.334821299999021
+Haverford76,0.15,Adamic/Adar,3.3608047000016086
+Haverford76,0.2,GCN (features + structure),48.387965100002475
+Haverford76,0.2,GCN (structure only),50.84562769997865
+Haverford76,0.2,Common neighbors,2.5827003000304103
+Haverford76,0.2,Jaccard,5.091669699992053
+Haverford76,0.2,Adamic/Adar,3.5162008000188507
+Simmons81,0.05,GCN (features + structure),32.43602700001793
+Simmons81,0.05,GCN (structure only),33.81080659996951
+Simmons81,0.05,Common neighbors,1.2170855000149459
+Simmons81,0.05,Jaccard,3.0136255999677815
+Simmons81,0.05,Adamic/Adar,1.9723606999614276
+Simmons81,0.1,GCN (features + structure),32.08072720002383
+Simmons81,0.1,GCN (structure only),39.592721400025766
+Simmons81,0.1,Common neighbors,1.4285090999910608
+Simmons81,0.1,Jaccard,2.284500500012655
+Simmons81,0.1,Adamic/Adar,1.4219371000071988
+Simmons81,0.15,GCN (features + structure),32.207332300022244
+Simmons81,0.15,GCN (structure only),38.25674129999243
+Simmons81,0.15,Common neighbors,1.0617001000209711
+Simmons81,0.15,Jaccard,2.1260990999871865
+Simmons81,0.15,Adamic/Adar,1.4119336000294425
+Simmons81,0.2,GCN (features + structure),32.822521099995356
+Simmons81,0.2,GCN (structure only),34.518505199986976
+Simmons81,0.2,Common neighbors,2.0966342000174336
+Simmons81,0.2,Jaccard,5.150834499974735
+Simmons81,0.2,Adamic/Adar,2.815734900010284
+Swarthmore42,0.05,GCN (features + structure),84.7149920000229
+Swarthmore42,0.05,GCN (structure only),76.76063489995431
+Swarthmore42,0.05,Common neighbors,3.376406900002621
+Swarthmore42,0.05,Jaccard,7.450434200000018
+Swarthmore42,0.05,Adamic/Adar,4.372984199959319
+Swarthmore42,0.1,GCN (features + structure),56.651801600004546
+Swarthmore42,0.1,GCN (structure only),60.317635699990205
+Swarthmore42,0.1,Common neighbors,2.829808399954345
+Swarthmore42,0.1,Jaccard,6.467094900028314
+Swarthmore42,0.1,Adamic/Adar,3.869084899954032
+Swarthmore42,0.15,GCN (features + structure),53.680930299975444
+Swarthmore42,0.15,GCN (structure only),57.12728860002244
+Swarthmore42,0.15,Common neighbors,2.7450369999860413
+Swarthmore42,0.15,Jaccard,6.423240100033581
+Swarthmore42,0.15,Adamic/Adar,3.6334497000207193
+Swarthmore42,0.2,GCN (features + structure),50.1531431999756
+Swarthmore42,0.2,GCN (structure only),52.13374690001365
+Swarthmore42,0.2,Common neighbors,2.4853351000347175
+Swarthmore42,0.2,Jaccard,5.627015199977905
+Swarthmore42,0.2,Adamic/Adar,3.384814999997616
+Amherst41,0.05,GCN (features + structure),88.98324480000883
+Amherst41,0.05,GCN (structure only),93.48982270003762
+Amherst41,0.05,Common neighbors,5.4989853000151925
+Amherst41,0.05,Jaccard,12.577813499956392
+Amherst41,0.05,Adamic/Adar,7.633610699966084
+Amherst41,0.1,GCN (features + structure),85.74670750001678
+Amherst41,0.1,GCN (structure only),88.05088480003178
+Amherst41,0.1,Common neighbors,6.0016733999946155
+Amherst41,0.1,Jaccard,11.610653000010643
+Amherst41,0.1,Adamic/Adar,6.748056799988262
+Amherst41,0.15,GCN (features + structure),82.29341049998766
+Amherst41,0.15,GCN (structure only),84.29807139997138
+Amherst41,0.15,Common neighbors,5.333360399992671
+Amherst41,0.15,Jaccard,11.13124020001851
+Amherst41,0.15,Adamic/Adar,6.567937100015115
+Amherst41,0.2,GCN (features + structure),79.1604957000236
+Amherst41,0.2,GCN (structure only),80.7144817999797
+Amherst41,0.2,Common neighbors,4.773499200004153
+Amherst41,0.2,Jaccard,10.174780800007284
+Amherst41,0.2,Adamic/Adar,6.17214070004411
+Bowdoin47,0.05,GCN (features + structure),83.47682060004445
+Bowdoin47,0.05,GCN (structure only),86.97139919997426
+Bowdoin47,0.05,Common neighbors,4.799123400007375
+Bowdoin47,0.05,Jaccard,11.487582099973224
+Bowdoin47,0.05,Adamic/Adar,6.948023999982979
+Bowdoin47,0.1,GCN (features + structure),78.96515519998502
+Bowdoin47,0.1,GCN (structure only),83.47280799999135
+Bowdoin47,0.1,Common neighbors,4.916928399994504
+Bowdoin47,0.1,Jaccard,10.80780169996433
+Bowdoin47,0.1,Adamic/Adar,6.092631000035908
+Bowdoin47,0.15,GCN (features + structure),77.57631119998405
+Bowdoin47,0.15,GCN (structure only),81.10615950002102
+Bowdoin47,0.15,Common neighbors,4.254898599989247
+Bowdoin47,0.15,Jaccard,10.1519408999593
+Bowdoin47,0.15,Adamic/Adar,6.13428150000982
+Bowdoin47,0.2,GCN (features + structure),71.285679899971
+Bowdoin47,0.2,GCN (structure only),78.4001702000387
+Bowdoin47,0.2,Common neighbors,3.7154738000244834
+Bowdoin47,0.2,Jaccard,10.158138400001917
+Bowdoin47,0.2,Adamic/Adar,7.450025799975265
+Hamilton46,0.05,GCN (features + structure),101.55127470003208
+Hamilton46,0.05,GCN (structure only),106.737686700013
+Hamilton46,0.05,Common neighbors,6.65392020001309
+Hamilton46,0.05,Jaccard,14.485143299971242
+Hamilton46,0.05,Adamic/Adar,7.931814400013536
+Hamilton46,0.1,GCN (features + structure),91.7306915000081
+Hamilton46,0.1,GCN (structure only),96.82081560004735
+Hamilton46,0.1,Common neighbors,5.319906199991237
+Hamilton46,0.1,Jaccard,14.64912329998333
+Hamilton46,0.1,Adamic/Adar,8.40369439998176
+Hamilton46,0.15,GCN (features + structure),86.75584320002235
+Hamilton46,0.15,GCN (structure only),92.24186260002898
+Hamilton46,0.15,Common neighbors,6.060807499976363
+Hamilton46,0.15,Jaccard,19.255323599965777
+Hamilton46,0.15,Adamic/Adar,12.061435499985237
+Hamilton46,0.2,GCN (features + structure),89.41223670000909
+Hamilton46,0.2,GCN (structure only),94.38336470001377
+Hamilton46,0.2,Common neighbors,4.612039499974344
+Hamilton46,0.2,Jaccard,15.328006599971559
+Hamilton46,0.2,Adamic/Adar,16.086715699988417
+Trinity100,0.05,GCN (features + structure),142.13718819996575
+Trinity100,0.05,GCN (structure only),121.90679629996885
+Trinity100,0.05,Common neighbors,6.941325600026175
+Trinity100,0.05,Jaccard,16.60098529997049
+Trinity100,0.05,Adamic/Adar,9.641721099964343
+Trinity100,0.1,GCN (features + structure),100.90965280000819
+Trinity100,0.1,GCN (structure only),119.56383529998129
+Trinity100,0.1,Common neighbors,8.874495099997148
+Trinity100,0.1,Jaccard,21.438553899992257
+Trinity100,0.1,Adamic/Adar,11.92617049999535
+Trinity100,0.15,GCN (features + structure),113.22364149999339
+Trinity100,0.15,GCN (structure only),108.29657870001392
+Trinity100,0.15,Common neighbors,6.240136499982327
+Trinity100,0.15,Jaccard,17.04657650005538
+Trinity100,0.15,Adamic/Adar,11.012261399999261
+Trinity100,0.2,GCN (features + structure),92.13111799996113
+Trinity100,0.2,GCN (structure only),98.65284080000129
+Trinity100,0.2,Common neighbors,6.777723800041713
+Trinity100,0.2,Jaccard,17.951612500008196
+Trinity100,0.2,Adamic/Adar,11.203439000004437
+USFCA72,0.05,GCN (features + structure),72.44859300000826
+USFCA72,0.05,GCN (structure only),76.81468439998571
+USFCA72,0.05,Common neighbors,7.386450699996203
+USFCA72,0.05,Jaccard,21.656037500011735
+USFCA72,0.05,Adamic/Adar,11.892561500018928
+USFCA72,0.1,GCN (features + structure),115.85871290002251
+USFCA72,0.1,GCN (structure only),188.93937899998855
+USFCA72,0.1,Common neighbors,7.6282763999770395
+USFCA72,0.1,Jaccard,19.70652239996707
+USFCA72,0.1,Adamic/Adar,10.427276599977631
+USFCA72,0.15,GCN (features + structure),112.94009689998347
+USFCA72,0.15,GCN (structure only),120.59795909997774
+USFCA72,0.15,Common neighbors,8.907842600019649
+USFCA72,0.15,Jaccard,21.072992900037207
+USFCA72,0.15,Adamic/Adar,11.303894100012258
+USFCA72,0.2,GCN (features + structure),104.92244130000472
+USFCA72,0.2,GCN (structure only),113.4393001999706
+USFCA72,0.2,Common neighbors,7.600424900010694
+USFCA72,0.2,Jaccard,18.894488300022203
+USFCA72,0.2,Adamic/Adar,10.292135299998336
+Williams40,0.05,GCN (features + structure),198.05621640000027
+Williams40,0.05,GCN (structure only),206.10074999998324
+Williams40,0.05,Common neighbors,23.225418200017884
+Williams40,0.05,Jaccard,53.58842260000529
+Williams40,0.05,Adamic/Adar,29.254825100011658
+Williams40,0.1,GCN (features + structure),187.70484230003785
+Williams40,0.1,GCN (structure only),196.20799869997427
+Williams40,0.1,Common neighbors,20.19578820001334
+Williams40,0.1,Jaccard,51.74896009999793
+Williams40,0.1,Adamic/Adar,28.439527400012594
+Williams40,0.15,GCN (features + structure),178.77448490000097
+Williams40,0.15,GCN (structure only),187.32390550000127
+Williams40,0.15,Common neighbors,16.383365100016817
+Williams40,0.15,Jaccard,42.36692599998787
+Williams40,0.15,Adamic/Adar,21.79766329994891
+Williams40,0.2,GCN (features + structure),167.88000980002107
+Williams40,0.2,GCN (structure only),171.10974099999294
+Williams40,0.2,Common neighbors,17.335449500009418
+Williams40,0.2,Jaccard,44.292848099954426
+Williams40,0.2,Adamic/Adar,24.351392399985343
+Oberlin44,0.05,GCN (features + structure),161.82022829999914
+Oberlin44,0.05,GCN (structure only),159.7799071999616
+Oberlin44,0.05,Common neighbors,22.67477099999087
+Oberlin44,0.05,Jaccard,43.25205500004813
+Oberlin44,0.05,Adamic/Adar,20.336431799980346
+Oberlin44,0.1,GCN (features + structure),155.91157220001332
+Oberlin44,0.1,GCN (structure only),163.7997218000237
+Oberlin44,0.1,Common neighbors,16.75935309997294
+Oberlin44,0.1,Jaccard,41.23767429997679
+Oberlin44,0.1,Adamic/Adar,22.93406729999697
+Oberlin44,0.15,GCN (features + structure),146.80168350000167
+Oberlin44,0.15,GCN (structure only),153.54722329997458
+Oberlin44,0.15,Common neighbors,15.917042300046887
+Oberlin44,0.15,Jaccard,37.44576789997518
+Oberlin44,0.15,Adamic/Adar,20.837902600003872
+Oberlin44,0.2,GCN (features + structure),141.43996869999683
+Oberlin44,0.2,GCN (structure only),150.7536121000303
+Oberlin44,0.2,Common neighbors,14.450666000018828
+Oberlin44,0.2,Jaccard,34.78321639995556
+Oberlin44,0.2,Adamic/Adar,18.556555499962997
