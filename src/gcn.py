@@ -52,6 +52,36 @@ class GCN(nn.Module):
         H = F.dropout(H, p=self.dropout, training=self.training)
         return self.conv2(A_hat, H)
 
+def train_node_classifier(A_hat, X, y, train_idx, num_classes, node_vectors=True,
+                        hidden_dim=64, epochs=200, lr=0.01, weight_decay=0.0, seed=0):
+    torch.manual_seed(seed)
+    n = A_hat.shape[0]
+    extra_parameters = []
+    if node_vectors:
+        E = nn.Parameter(torch.empty(n, hidden_dim))
+        nn.init.xavier_uniform_(E)
+        extra_parameters = [E]
+
+    def inputs():
+        if not node_vectors:
+            return X
+        return E if X is None else torch.cat([X, E], dim=1)
+
+    model = GCN(inputs().shape[1], hidden_dim, num_classes)
+    optimizer = torch.optim.Adam(list(model.parameters()) + extra_parameters,
+                                lr=lr, weight_decay=weight_decay)
+    model.train()
+    for epoch in range(epochs):
+        optimizer.zero_grad()
+        out = model(A_hat, inputs())
+        loss = F.cross_entropy(out[train_idx], y[train_idx])
+        loss.backward()
+        optimizer.step()
+
+    model.eval()
+    with torch.no_grad():
+        return model(A_hat, inputs()).argmax(dim=1)
+
 class GCNLinkPredictor(LinkPrediction):
     def __init__(self, graph, features=None, hidden_dim=64, epochs=200, lr=0.01, seed=0):
         super(GCNLinkPredictor, self).__init__(graph)
@@ -93,3 +123,5 @@ class GCNLinkPredictor(LinkPrediction):
             scores = (Z[u] * Z[v]).sum(dim=1).tolist()
         self.scores = dict(zip(pairs, scores))
         return self
+
+    
